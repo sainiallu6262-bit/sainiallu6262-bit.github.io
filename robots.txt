@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sainiallu6262-bit.github.io/sitemap.xml
